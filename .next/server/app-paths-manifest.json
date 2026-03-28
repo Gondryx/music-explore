@@ -1,0 +1,7 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/page": "app/page.js",
+  "/genre/[slug]/page": "app/genre/[slug]/page.js",
+  "/feeling/[slug]/page": "app/feeling/[slug]/page.js",
+  "/timeline/[slug]/page": "app/timeline/[slug]/page.js"
+}
